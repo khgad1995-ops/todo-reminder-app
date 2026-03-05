@@ -1,0 +1,13 @@
+com/todoapp/model/Task.class
+com/todoapp/App.class
+com/todoapp/controller/TaskDialogController.class
+com/todoapp/dao/TaskDAO.class
+com/todoapp/service/ReminderService.class
+com/todoapp/controller/MainController$3.class
+module-info.class
+com/todoapp/dao/DatabaseManager.class
+com/todoapp/controller/MainController$2.class
+com/todoapp/model/Priority.class
+com/todoapp/controller/MainController.class
+com/todoapp/controller/MainController$1.class
+com/todoapp/model/Status.class

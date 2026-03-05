@@ -1,0 +1,107 @@
+/* Root styling */
+.root-pane {
+    -fx-background-color: #f5f5f5;
+}
+
+/* Header */
+.header-bar {
+    -fx-background-color: #2c3e50;
+}
+
+.app-title {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+/* Table styling */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #ddd;
+}
+
+.table-view .column-header {
+    -fx-background-color: #34495e;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Row status coloring */
+.row-overdue .cell {
+    -fx-background-color: #ffcccc;
+    -fx-text-fill: #cc0000;
+}
+
+.row-done .cell {
+    -fx-background-color: #ccffcc;
+    -fx-text-fill: #006600;
+}
+
+.row-in-progress .cell {
+    -fx-background-color: #fff3cd;
+    -fx-text-fill: #856404;
+}
+
+/* Button bar */
+.button-bar {
+    -fx-background-color: #ecf0f1;
+    -fx-border-color: #ddd;
+    -fx-border-width: 1 0 0 0;
+}
+
+/* Buttons */
+.button {
+    -fx-padding: 8 18;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+}
+
+.btn-add {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+}
+
+.btn-add:hover {
+    -fx-background-color: #219a52;
+}
+
+.btn-edit {
+    -fx-background-color: #2980b9;
+    -fx-text-fill: white;
+}
+
+.btn-edit:hover {
+    -fx-background-color: #2472a4;
+}
+
+.btn-delete {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+}
+
+.btn-delete:hover {
+    -fx-background-color: #c0392b;
+}
+
+.btn-done {
+    -fx-background-color: #8e44ad;
+    -fx-text-fill: white;
+}
+
+.btn-done:hover {
+    -fx-background-color: #7d3c98;
+}
+
+.btn-refresh {
+    -fx-background-color: #f39c12;
+    -fx-text-fill: white;
+}
+
+.btn-refresh:hover {
+    -fx-background-color: #d68910;
+}

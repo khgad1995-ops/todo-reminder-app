@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<DialogPane fx:controller="com.todoapp.controller.TaskDialogController"
+            xmlns:fx="http://javafx.com/fxml"
+            prefWidth="420" prefHeight="350">
+
+    <header>
+        <Label fx:id="headerLabel" text="Add New Task" style="-fx-font-size: 18; -fx-font-weight: bold;"/>
+    </header>
+
+    <content>
+        <GridPane hgap="10" vgap="12">
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+
+            <Label text="Title:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="titleField" promptText="Task title" GridPane.rowIndex="0" GridPane.columnIndex="1"
+                       HBox.hgrow="ALWAYS"/>
+
+            <Label text="Description:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextArea fx:id="descriptionArea" promptText="Optional description" prefRowCount="3"
+                      GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <Label text="Due Date:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <DatePicker fx:id="dueDatePicker" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+            <Label text="Due Time:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <TextField fx:id="dueTimeField" promptText="hh:mm AM/PM (e.g. 02:30 PM)"
+                       GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+            <Label text="Priority:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="priorityCombo" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+            <Label text="Status:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="statusCombo" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+            <columnConstraints>
+                <ColumnConstraints minWidth="90" halignment="RIGHT"/>
+                <ColumnConstraints hgrow="ALWAYS" fillWidth="true" minWidth="250"/>
+            </columnConstraints>
+        </GridPane>
+    </content>
+
+    <buttonTypes>
+        <ButtonType fx:constant="OK"/>
+        <ButtonType fx:constant="CANCEL"/>
+    </buttonTypes>
+</DialogPane>
